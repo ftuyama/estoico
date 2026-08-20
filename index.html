@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Memento: um ritual diário de clareza, inspirado no estoicismo e na psicologia."
+    />
+    <title>Memento — clareza para hoje</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Memento, início">Memento<span>.</span></a>
+        <p class="date" id="date"></p>
+      </header>
+
+      <section class="ritual" aria-labelledby="ritual-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span id="tradition"></span></div>
+        <p class="kicker">Um ritual de clareza para hoje</p>
+
+        <blockquote class="quote">
+          <p id="ritual-title"></p>
+          <footer>
+            <cite id="author"></cite>
+            <span aria-hidden="true">·</span>
+            <span id="source"></span>
+          </footer>
+        </blockquote>
+
+        <div class="reflection-grid">
+          <section class="reflection" aria-labelledby="lesson-label">
+            <p class="section-label" id="lesson-label">Para levar consigo</p>
+            <p id="lesson"></p>
+          </section>
+          <section class="prompt" aria-labelledby="prompt-label">
+            <p class="section-label" id="prompt-label">Pergunta para agora</p>
+            <p id="question"></p>
+          </section>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>O que depende de você, merece a sua atenção.</p>
+        <span class="footer-mark" aria-hidden="true">M</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
