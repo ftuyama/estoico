@@ -1,9 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ftuyama.github.io/estoico/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/fr/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/de/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/it/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/ja/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/estoico/zh/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/estoico/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/estoico/en/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/estoico/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/estoico/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/estoico/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
   </url>
 </urlset>

@@ -20,7 +20,7 @@ body {
     radial-gradient(circle at 12% 12%, rgba(190, 137, 98, 0.16), transparent 22rem),
     radial-gradient(circle at 88% 80%, rgba(166, 79, 57, 0.09), transparent 26rem),
     var(--paper);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", "Songti SC", "Noto Serif CJK SC", serif;
 }
 
 .page-shell {
@@ -52,6 +52,31 @@ body {
 
 .date, .footer { color: var(--muted); font-size: 0.66rem; }
 .date { margin: 0; }
+
+.lang-switch {
+  display: flex;
+  gap: 0.55rem;
+  font: 700 0.62rem/1 Arial, Helvetica, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.lang-switch a {
+  color: var(--muted);
+  text-decoration: none;
+  padding-bottom: 0.18rem;
+  border-bottom: 1px solid transparent;
+}
+
+.lang-switch a:hover,
+.lang-switch a:focus-visible {
+  color: var(--ink);
+  border-color: var(--terracotta);
+}
+
+.lang-switch a[aria-current="page"] {
+  color: var(--terracotta);
+  border-color: currentColor;
+}
 
 .ritual {
   width: min(100%, 850px);
@@ -88,6 +113,13 @@ body {
   letter-spacing: -0.045em;
   line-height: 1.02;
   text-wrap: balance;
+}
+
+html[lang="ja"] .quote > p,
+html[lang="zh-CN"] .quote > p {
+  max-width: 16ch;
+  letter-spacing: 0;
+  line-height: 1.25;
 }
 
 .quote footer {
@@ -167,8 +199,14 @@ body {
 .footer p { margin: 0; text-transform: none; letter-spacing: 0; font: italic 0.75rem/1.3 Georgia, "Times New Roman", serif; }
 .footer-mark { color: var(--terracotta); font: 700 0.9rem/1 Georgia, "Times New Roman", serif; }
 
+@media (max-width: 900px) {
+  .topbar { flex-wrap: wrap; row-gap: 0.7rem; }
+  .lang-switch { order: 3; width: 100%; }
+}
+
 @media (max-width: 640px) {
   .page-shell { min-height: 100svh; padding: 1.4rem 1.3rem 1.2rem; }
+  .lang-switch { gap: 0.9rem; }
   .ritual { margin: 0; padding: 3.8rem 0 2.6rem; }
   .quote > p { max-width: 16ch; font-size: clamp(2.25rem, 11vw, 3.4rem); }
   .reflection-grid { grid-template-columns: 1fr; gap: 0.65rem; margin-top: 2.5rem; }

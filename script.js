@@ -259,9 +259,6 @@ const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
 
 const today = dateKey();
 const ritual = rituals[dayIndex(today)];
-const checkIn = document.querySelector("#check-in");
-const checkLabel = document.querySelector("#check-label");
-const storageKey = `memento-check-in:${today}`;
 
 document.querySelector("#date").textContent = dateFormatter.format(new Date());
 document.querySelector("#tradition").textContent = ritual.tradition;
@@ -270,20 +267,6 @@ document.querySelector("#author").textContent = ritual.author;
 document.querySelector("#source").textContent = ritual.source;
 document.querySelector("#lesson").textContent = ritual.lesson;
 document.querySelector("#question").textContent = ritual.question;
-
-function updateCheckIn(isComplete) {
-  checkIn.classList.toggle("is-complete", isComplete);
-  checkIn.setAttribute("aria-pressed", String(isComplete));
-  checkLabel.textContent = isComplete ? "Prática concluída hoje" : "Praticar isto hoje";
-}
-
-updateCheckIn(localStorage.getItem(storageKey) === "true");
-
-checkIn.addEventListener("click", () => {
-  const isComplete = checkIn.getAttribute("aria-pressed") !== "true";
-  localStorage.setItem(storageKey, String(isComplete));
-  updateCheckIn(isComplete);
-});
 
 const desktop = window.matchMedia("(min-width: 641px)");
 const pageShell = document.querySelector(".page-shell");
