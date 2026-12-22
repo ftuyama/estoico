@@ -48,28 +48,64 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Memento",
-        "alternateName": "estoico",
-        "url": "https://ftuyama.github.io/estoico/zh/",
-        "description": "受斯多葛主义启发的每日清醒仪式：每天一段引文、一条启示和一个反思问题。",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "zh-CN",
-        "author": {
-          "@type": "Person",
-          "name": "Felipe Tuyama",
-          "url": "https://ftuyama.github.io/"
-        },
-        "codeRepository": "https://github.com/ftuyama/estoico",
-        "image": "https://ftuyama.github.io/estoico/og.png",
-        "isAccessibleForFree": true,
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Memento",
+            "alternateName": "estoico",
+            "url": "https://ftuyama.github.io/estoico/zh/",
+            "description": "受斯多葛主义启发的每日清醒仪式：每天一段引文、一条启示和一个反思问题。",
+            "applicationCategory": "LifestyleApplication",
+            "inLanguage": "zh-CN",
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            },
+            "codeRepository": "https://github.com/ftuyama/estoico",
+            "image": "https://ftuyama.github.io/estoico/og.png",
+            "isAccessibleForFree": true,
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/estoico/zh/#faq",
+            "inLanguage": "zh-CN",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Memento 是什么？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Memento 是一个每日清醒仪式，将来自斯多葛主义、哲学或心理学的一段话，与一条实践启示和一个反思问题结合起来。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "使用需要创建账户吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不需要。Memento 直接在浏览器中运行，免费且无需注册或安装。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "引文和启示来自哪里？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "这些语句改编自哲学传统和心理学观点；每天提供的是实践性反思，而非临床或治疗建议。"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -128,6 +164,25 @@
           <li>在接下来的几个小时里，把这条启示带入一个具体时刻。</li>
           <li>为自己回答问题，可以写下来，也可以在心里默想。</li>
         </ol>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">常见问题</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Memento 是什么？</h3>
+            <p>Memento 是一个每日清醒仪式，将来自斯多葛主义、哲学或心理学的一段话，与一条实践启示和一个反思问题结合起来。</p>
+          </div>
+          <div class="faq-item">
+            <h3>使用需要创建账户吗？</h3>
+            <p>不需要。Memento 直接在浏览器中运行，免费且无需注册或安装。</p>
+          </div>
+          <div class="faq-item">
+            <h3>引文和启示来自哪里？</h3>
+            <p>这些语句改编自哲学传统和心理学观点；每天提供的是实践性反思，而非临床或治疗建议。</p>
+          </div>
+        </div>
       </section>
 
       <footer class="footer">

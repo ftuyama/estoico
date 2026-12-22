@@ -13,6 +13,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/en/</loc>
@@ -27,6 +28,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/es/</loc>
@@ -41,6 +43,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/fr/</loc>
@@ -55,6 +58,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/de/</loc>
@@ -69,6 +73,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/it/</loc>
@@ -83,6 +88,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/ja/</loc>
@@ -97,6 +103,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
   <url>
     <loc>https://ftuyama.github.io/estoico/zh/</loc>
@@ -111,5 +118,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/estoico/it/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/estoico/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/estoico/zh/" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/estoico/" />
   </url>
 </urlset>

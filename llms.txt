@@ -1,0 +1,26 @@
+# Memento (Estoico)
+
+> A daily ritual of clarity inspired by Stoicism, philosophy and psychology: a reading, a practical lesson and a reflection question for each day.
+
+Memento is a free browser ritual available in eight languages. Each day combines a quote from Stoic, philosophical or psychological traditions with a practical lesson and a question for reflection.
+
+## Languages
+
+- [Português (Brasil)](https://ftuyama.github.io/estoico/): Um ritual diário de clareza inspirado no estoicismo e na psicologia.
+- [English](https://ftuyama.github.io/estoico/en/): A daily ritual of clarity inspired by Stoicism and psychology.
+- [Español](https://ftuyama.github.io/estoico/es/): Un ritual diario de claridad inspirado en el estoicismo y la psicología.
+- [Français](https://ftuyama.github.io/estoico/fr/): Un rituel quotidien de clarté inspiré du stoïcisme et de la psychologie.
+- [Deutsch](https://ftuyama.github.io/estoico/de/): Ein tägliches Ritual der Klarheit, inspiriert von der Stoa und der Psychologie.
+- [Italiano](https://ftuyama.github.io/estoico/it/): Un rituale quotidiano di chiarezza ispirato allo stoicismo e alla psicologia.
+- [日本語](https://ftuyama.github.io/estoico/ja/): ストア哲学と心理学に着想を得た毎日の明晰さの儀式。
+- [简体中文](https://ftuyama.github.io/estoico/zh/): 受斯多葛主义与心理学启发的每日清醒仪式。
+
+## How it works
+
+Each visit picks a daily ritual: a tradition, a quote with author and source, a lesson to take away and a question to reflect on. The content is static and runs entirely in the browser, with no account or installation.
+
+## Optional
+
+- [Source code](https://github.com/ftuyama/estoico): Static site source on GitHub.
+- [Sitemap](https://ftuyama.github.io/estoico/sitemap.xml): All localized URLs.
+- [Author](https://ftuyama.github.io/): Felipe Tuyama.

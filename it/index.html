@@ -48,28 +48,64 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Memento",
-        "alternateName": "estoico",
-        "url": "https://ftuyama.github.io/estoico/it/",
-        "description": "Rituale quotidiano di chiarezza ispirato allo stoicismo: una lettura, una lezione e una domanda di riflessione al giorno.",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "it",
-        "author": {
-          "@type": "Person",
-          "name": "Felipe Tuyama",
-          "url": "https://ftuyama.github.io/"
-        },
-        "codeRepository": "https://github.com/ftuyama/estoico",
-        "image": "https://ftuyama.github.io/estoico/og.png",
-        "isAccessibleForFree": true,
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Memento",
+            "alternateName": "estoico",
+            "url": "https://ftuyama.github.io/estoico/it/",
+            "description": "Rituale quotidiano di chiarezza ispirato allo stoicismo: una lettura, una lezione e una domanda di riflessione al giorno.",
+            "applicationCategory": "LifestyleApplication",
+            "inLanguage": "it",
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            },
+            "codeRepository": "https://github.com/ftuyama/estoico",
+            "image": "https://ftuyama.github.io/estoico/og.png",
+            "isAccessibleForFree": true,
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/estoico/it/#faq",
+            "inLanguage": "it",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Che cos'è Memento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "È un rituale quotidiano di chiarezza che unisce una lettura dello stoicismo, della filosofia o della psicologia a una lezione pratica e a una domanda di riflessione."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Serve un account per usarlo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Memento funziona direttamente nel browser, è gratuito e non richiede registrazione né installazione."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono le letture e la lezione?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le frasi sono adattate da tradizioni filosofiche e da idee della psicologia; ogni giorno propone una riflessione pratica, non un consiglio clinico o terapeutico."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -128,6 +164,25 @@
           <li>Porta la lezione in un momento concreto delle prossime ore.</li>
           <li>Rispondi alla domanda per te stesso, per iscritto o in silenzio.</li>
         </ol>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Domande frequenti</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Che cos'è Memento?</h3>
+            <p>È un rituale quotidiano di chiarezza che unisce una lettura dello stoicismo, della filosofia o della psicologia a una lezione pratica e a una domanda di riflessione.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Serve un account per usarlo?</h3>
+            <p>No. Memento funziona direttamente nel browser, è gratuito e non richiede registrazione né installazione.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Da dove vengono le letture e la lezione?</h3>
+            <p>Le frasi sono adattate da tradizioni filosofiche e da idee della psicologia; ogni giorno propone una riflessione pratica, non un consiglio clinico o terapeutico.</p>
+          </div>
+        </div>
       </section>
 
       <footer class="footer">

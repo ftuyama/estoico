@@ -48,28 +48,64 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Memento",
-        "alternateName": "estoico",
-        "url": "https://ftuyama.github.io/estoico/en/",
-        "description": "Daily ritual of clarity inspired by Stoicism: a reading, a lesson and a reflection question each day.",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "en",
-        "author": {
-          "@type": "Person",
-          "name": "Felipe Tuyama",
-          "url": "https://ftuyama.github.io/"
-        },
-        "codeRepository": "https://github.com/ftuyama/estoico",
-        "image": "https://ftuyama.github.io/estoico/og.png",
-        "isAccessibleForFree": true,
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Memento",
+            "alternateName": "estoico",
+            "url": "https://ftuyama.github.io/estoico/en/",
+            "description": "Daily ritual of clarity inspired by Stoicism: a reading, a lesson and a reflection question each day.",
+            "applicationCategory": "LifestyleApplication",
+            "inLanguage": "en",
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            },
+            "codeRepository": "https://github.com/ftuyama/estoico",
+            "image": "https://ftuyama.github.io/estoico/og.png",
+            "isAccessibleForFree": true,
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/estoico/en/#faq",
+            "inLanguage": "en",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Memento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is a daily ritual of clarity that pairs a reading from Stoicism, philosophy or psychology with a practical lesson and a reflection question."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account to use it?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Memento runs directly in the browser, is free and requires no signup or installation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where do the readings and lessons come from?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The quotes are adapted from philosophical traditions and ideas from psychology; each day offers a practical reflection, not clinical or therapeutic advice."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -128,6 +164,25 @@
           <li>Carry the lesson into one concrete moment in the next few hours.</li>
           <li>Answer the question for yourself, in writing or silently.</li>
         </ol>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What is Memento?</h3>
+            <p>It is a daily ritual of clarity that pairs a reading from Stoicism, philosophy or psychology with a practical lesson and a reflection question.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do I need an account to use it?</h3>
+            <p>No. Memento runs directly in the browser, is free and requires no signup or installation.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Where do the readings and lessons come from?</h3>
+            <p>The quotes are adapted from philosophical traditions and ideas from psychology; each day offers a practical reflection, not clinical or therapeutic advice.</p>
+          </div>
+        </div>
       </section>
 
       <footer class="footer">

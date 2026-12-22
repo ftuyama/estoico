@@ -48,28 +48,64 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Memento",
-        "alternateName": "estoico",
-        "url": "https://ftuyama.github.io/estoico/de/",
-        "description": "Tägliches Klarheitsritual, inspiriert von der Stoa: eine Lesung, eine Lektion und eine Reflexionsfrage pro Tag.",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "de",
-        "author": {
-          "@type": "Person",
-          "name": "Felipe Tuyama",
-          "url": "https://ftuyama.github.io/"
-        },
-        "codeRepository": "https://github.com/ftuyama/estoico",
-        "image": "https://ftuyama.github.io/estoico/og.png",
-        "isAccessibleForFree": true,
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Memento",
+            "alternateName": "estoico",
+            "url": "https://ftuyama.github.io/estoico/de/",
+            "description": "Tägliches Klarheitsritual, inspiriert von der Stoa: eine Lesung, eine Lektion und eine Reflexionsfrage pro Tag.",
+            "applicationCategory": "LifestyleApplication",
+            "inLanguage": "de",
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            },
+            "codeRepository": "https://github.com/ftuyama/estoico",
+            "image": "https://ftuyama.github.io/estoico/og.png",
+            "isAccessibleForFree": true,
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/estoico/de/#faq",
+            "inLanguage": "de",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Was ist Memento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Memento ist ein tägliches Ritual der Klarheit: eine Lesung aus Stoa, Philosophie oder Psychologie, kombiniert mit einer praktischen Lektion und einer Reflexionsfrage."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Brauche ich ein Konto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nein. Memento läuft direkt im Browser, ist kostenlos und erfordert weder Anmeldung noch Installation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher stammen die Lesungen und Lektionen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Sätze sind an philosophische Traditionen und Ideen der Psychologie angelehnt; jeder Tag bietet eine praktische Reflexion, keine klinische oder therapeutische Beratung."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -128,6 +164,25 @@
           <li>Nimm die Lektion in einen konkreten Moment der nächsten Stunden mit.</li>
           <li>Beantworte die Frage für dich selbst, schriftlich oder im Stillen.</li>
         </ol>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Häufige Fragen</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Was ist Memento?</h3>
+            <p>Memento ist ein tägliches Ritual der Klarheit: eine Lesung aus Stoa, Philosophie oder Psychologie, kombiniert mit einer praktischen Lektion und einer Reflexionsfrage.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Brauche ich ein Konto?</h3>
+            <p>Nein. Memento läuft direkt im Browser, ist kostenlos und erfordert weder Anmeldung noch Installation.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Woher stammen die Lesungen und Lektionen?</h3>
+            <p>Die Sätze sind an philosophische Traditionen und Ideen der Psychologie angelehnt; jeder Tag bietet eine praktische Reflexion, keine klinische oder therapeutische Beratung.</p>
+          </div>
+        </div>
       </section>
 
       <footer class="footer">

@@ -48,28 +48,64 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Memento",
-        "alternateName": "estoico",
-        "url": "https://ftuyama.github.io/estoico/ja/",
-        "description": "ストア哲学に着想を得た毎日の明晰さの儀式：1日1つの一節、教訓、内省の問い。",
-        "applicationCategory": "LifestyleApplication",
-        "inLanguage": "ja",
-        "author": {
-          "@type": "Person",
-          "name": "Felipe Tuyama",
-          "url": "https://ftuyama.github.io/"
-        },
-        "codeRepository": "https://github.com/ftuyama/estoico",
-        "image": "https://ftuyama.github.io/estoico/og.png",
-        "isAccessibleForFree": true,
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Memento",
+            "alternateName": "estoico",
+            "url": "https://ftuyama.github.io/estoico/ja/",
+            "description": "ストア哲学に着想を得た毎日の明晰さの儀式：1日1つの一節、教訓、内省の問い。",
+            "applicationCategory": "LifestyleApplication",
+            "inLanguage": "ja",
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            },
+            "codeRepository": "https://github.com/ftuyama/estoico",
+            "image": "https://ftuyama.github.io/estoico/og.png",
+            "isAccessibleForFree": true,
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/estoico/ja/#faq",
+            "inLanguage": "ja",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Memento とは何ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ストア哲学・哲学・心理学からの一節に、実践的な教訓と振り返りの問いを組み合わせた、毎日の明晰さのための儀式です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "アカウントは必要ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。Memento はブラウザで直接動く無料のサイトで、登録もインストールも不要です。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "一節と教訓はどこから来ていますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "言葉は哲学の伝統や心理学の考えをもとにしたもので、毎日、臨床的・治療的な助言ではなく実践的な振り返りを提案します。"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
@@ -128,6 +164,25 @@
           <li>教訓を、これから数時間の具体的な場面で意識してみましょう。</li>
           <li>問いに対して、書き留めても、心の中で答えても構いません。</li>
         </ol>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">よくある質問</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Memento とは何ですか？</h3>
+            <p>ストア哲学・哲学・心理学からの一節に、実践的な教訓と振り返りの問いを組み合わせた、毎日の明晰さのための儀式です。</p>
+          </div>
+          <div class="faq-item">
+            <h3>アカウントは必要ですか？</h3>
+            <p>いいえ。Memento はブラウザで直接動く無料のサイトで、登録もインストールも不要です。</p>
+          </div>
+          <div class="faq-item">
+            <h3>一節と教訓はどこから来ていますか？</h3>
+            <p>言葉は哲学の伝統や心理学の考えをもとにしたもので、毎日、臨床的・治療的な助言ではなく実践的な振り返りを提案します。</p>
+          </div>
+        </div>
       </section>
 
       <footer class="footer">

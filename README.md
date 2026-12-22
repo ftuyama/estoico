@@ -21,7 +21,7 @@
 </p>
 
 <p>
-  <img src="assets/readme-hero.png" alt="A página do Memento com a citação do dia, uma ideia para levar e uma pergunta para agora" width="880" />
+  <img src="assets/readme-hero.webp" alt="A página do Memento com a citação do dia, uma ideia para levar e uma pergunta para agora" width="880" />
   <br />
   <sub><i>Uma página por dia: a citação, a ideia para levar e a pergunta para agora.</i></sub>
 </p>
