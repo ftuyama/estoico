@@ -268,26 +268,3 @@ document.querySelector("#source").textContent = ritual.source;
 document.querySelector("#lesson").textContent = ritual.lesson;
 document.querySelector("#question").textContent = ritual.question;
 
-const desktop = window.matchMedia("(min-width: 641px)");
-const pageShell = document.querySelector(".page-shell");
-let resizeFrame;
-
-function fitDesktopViewport() {
-  pageShell.style.zoom = "1";
-  pageShell.style.minHeight = "100dvh";
-
-  if (!desktop.matches) return;
-
-  const scale = Math.min(1, window.innerHeight / pageShell.scrollHeight);
-  pageShell.style.zoom = String(scale);
-  pageShell.style.minHeight = `${window.innerHeight / scale}px`;
-}
-
-function scheduleViewportFit() {
-  cancelAnimationFrame(resizeFrame);
-  resizeFrame = requestAnimationFrame(fitDesktopViewport);
-}
-
-window.addEventListener("resize", scheduleViewportFit);
-desktop.addEventListener("change", scheduleViewportFit);
-scheduleViewportFit();
