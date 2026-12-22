@@ -238,6 +238,134 @@ const rituals = [
     source: "Idea inspired by his work",
     lesson: "You don't need ideal conditions to try something; you need enough safety to begin.",
     question: "How can you make the next step a little safer and more possible?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "You are not the thought that passes; you are the awareness that notices it.",
+    author: "Ramana Maharshi",
+    source: "Idea inspired by the teaching of 'Who am I?'",
+    lesson: "Instead of arguing with every thought, return to the quiet awareness that notices it arise and pass.",
+    question: "Who is aware of the thought occupying your mind right now?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "What you seek outside is already your own being.",
+    author: "Upanishads",
+    source: "Idea inspired by the Chandogya Upanishad",
+    lesson: "Seeking approval, safety or meaning outside is natural; remembering what already exists within restores proportion to the search.",
+    question: "What are you trying to get from outside that may already be available within?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "You have a right to your actions, but not to the fruits of them.",
+    author: "Bhagavad Gita",
+    source: "Bhagavad Gita, II.47",
+    lesson: "Do the part that is yours with care and let go of demanding the result. The action remains yours; the outcome does not.",
+    question: "Which task can you do wholeheartedly without tying your peace to the outcome?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Watch desire without becoming the desire, and it loses part of its command.",
+    author: "Nisargadatta Maharaj",
+    source: "Idea inspired by 'I Am That'",
+    lesson: "A desire seen as inner weather stops being an order. Creating that gap is already freedom.",
+    question: "Which desire can you notice right now without turning into it?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "We are what our repeated thoughts have made us; therefore, take care of what you think.",
+    author: "Swami Vivekananda",
+    source: "Idea attributed to his lectures and writings",
+    lesson: "Repetition carves mental paths. Choosing where to place your attention is a concrete form of self-determination.",
+    question: "Which thought are you repeating today that you would like to interrupt?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "You are not the wave that changes; you are the ocean that remains.",
+    author: "Adi Shankara",
+    source: "Idea inspired by the Vivekachudamani",
+    lesson: "Emotions, roles and circumstances rise and fall like waves. The awareness that observes them is not lost in any of them.",
+    question: "Which role or emotion are you mistaking for who you are?"
+  },
+  {
+    tradition: "Stoicism",
+    quote: "Do not ask that events happen as you wish; wish that they happen as they do, and your life will go well.",
+    author: "Epictetus",
+    source: "Enchiridion, VIII",
+    lesson: "Accepting the fact is not approving injustice or giving up action; it is no longer demanding that reality sign a contract it never signed.",
+    question: "What changes if you stop demanding that this fact were different?"
+  },
+  {
+    tradition: "Stoicism",
+    quote: "The soul is dyed with the color of its thoughts.",
+    author: "Marcus Aurelius",
+    source: "Meditations, V.16",
+    lesson: "What you repeat mentally does not stay only in the mind: it becomes a disposition of the body, the gaze and your choices.",
+    question: "Which thought deserves less space today — and which deserves more?"
+  },
+  {
+    tradition: "Stoicism",
+    quote: "It is not that we have little time, but that we waste much of it.",
+    author: "Seneca",
+    source: "On the Shortness of Life, 1",
+    lesson: "The complaint of having no time often hides choices that have never been examined calmly.",
+    question: "Where are you spending time that you would rather be investing?"
+  },
+  {
+    tradition: "Stoicism",
+    quote: "Keep death before your eyes and you will never harbor petty thoughts.",
+    author: "Epictetus",
+    source: "Enchiridion, XXI",
+    lesson: "Awareness of finitude is not morbid: it puts vanities in proportion and restores urgency to what truly matters.",
+    question: "If this phase of your life ended soon, what would still deserve your energy today?"
+  },
+  {
+    tradition: "Individual psychology",
+    quote: "We are not determined by what happened, but by the meaning we give to what happened.",
+    author: "Alfred Adler",
+    source: "Idea inspired by Individual Psychology",
+    lesson: "Retelling a story does not erase the pain; it returns to the present the possibility of choosing a new meaning and a new step.",
+    question: "Which story from your past can you retell in a truer and more useful way?"
+  },
+  {
+    tradition: "Attachment psychology",
+    quote: "Exploring the world with confidence depends on knowing there is a harbor to return to.",
+    author: "John Bowlby",
+    source: "Idea inspired by attachment theory",
+    lesson: "Autonomy is not built against bonds, but on reliable foundations. Strengthening a base also strengthens courage.",
+    question: "To whom or to what can you return to recover strength before moving on?"
+  },
+  {
+    tradition: "Trauma psychology",
+    quote: "The body also keeps what the mind has not yet managed to say.",
+    author: "Bessel van der Kolk",
+    source: "Idea inspired by 'The Body Keeps the Score'",
+    lesson: "Feeling the body kindly can open a way out of autopilot. Force nothing; just notice what is already present.",
+    question: "Which sensation in the body can you simply notice now, without trying to change it?"
+  },
+  {
+    tradition: "Flow psychology",
+    quote: "The flow experience arises when challenge and skill are in balance.",
+    author: "Mihaly Csikszentmihalyi",
+    source: "Idea inspired by the psychology of flow",
+    lesson: "Adjusting the challenge to your current ability yields more than demanding an idealized version of yourself. Start on the right step.",
+    question: "How can you adjust the size of today's challenge?"
+  },
+  {
+    tradition: "Self-compassion",
+    quote: "Speak to yourself as you would speak to someone you love who is learning.",
+    author: "Kristin Neff",
+    source: "Idea inspired by research on self-compassion",
+    lesson: "Self-criticism sometimes moves us through fear; self-compassion sustains effort without destroying who you are.",
+    question: "Which harsh phrase can you trade for a fairer way of speaking to yourself?"
+  },
+  {
+    tradition: "Cognitive psychology",
+    quote: "We are blind to our own blindness — and we do not even know it.",
+    author: "Daniel Kahneman",
+    source: "Idea inspired by 'Thinking, Fast and Slow'",
+    lesson: "Confidence in a first impression is not proof of accuracy. Good decisions sometimes begin by admitting what you cannot see.",
+    question: "Where can you seek a perspective that contradicts your first reading?"
   }
 ];
 

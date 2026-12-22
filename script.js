@@ -238,6 +238,134 @@ const rituals = [
     source: "Ideia inspirada em sua obra",
     lesson: "Você não precisa de condições ideais para tentar algo; precisa de segurança suficiente para começar.",
     question: "Como pode tornar o próximo passo um pouco mais seguro e possível?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Você não é o pensamento que passa; é a consciência que o observa.",
+    author: "Ramana Maharshi",
+    source: "Ideia inspirada no ensinamento de 'Quem sou eu?'",
+    lesson: "Em vez de discutir com cada pensamento, volte à percepção quieta que nota o pensamento surgir e passar.",
+    question: "Quem está ciente do pensamento que ocupa sua mente agora?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Aquilo que você procura fora já é o seu próprio ser.",
+    author: "Upanishads",
+    source: "Ideia inspirada no Chandogya Upanishad",
+    lesson: "Buscar aprovação, segurança ou sentido fora é natural; lembrar do que já existe em você devolve proporção à busca.",
+    question: "O que você está tentando obter de fora que talvez já esteja disponível dentro?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Você tem direito à ação, mas não aos frutos dela.",
+    author: "Bhagavad Gita",
+    source: "Bhagavad Gita, II.47",
+    lesson: "Faça a parte que lhe cabe com cuidado e solte a exigência de controlar o resultado. A ação continua sua; o desfecho não.",
+    question: "Qual tarefa você pode fazer por inteiro, sem prender sua paz ao resultado?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Observe o desejo sem se tornar o desejo, e ele perde parte do comando.",
+    author: "Nisargadatta Maharaj",
+    source: "Ideia inspirada em 'Eu Sou Aquilo'",
+    lesson: "Um desejo percebido como clima interno deixa de ser uma ordem. Criar esse intervalo já é liberdade.",
+    question: "Que desejo você pode notar agora sem se transformar nele?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Somos o que nossos pensamentos repetidos nos fizeram; por isso, cuide do que você pensa.",
+    author: "Swami Vivekananda",
+    source: "Ideia atribuída a suas palestras e escritos",
+    lesson: "A repetição abre caminhos na mente. Escolher onde colocar a atenção é uma forma concreta de autodeterminação.",
+    question: "Que pensamento você está repetindo hoje que gostaria de interromper?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Você não é a onda que muda; é o oceano que permanece.",
+    author: "Adi Shankara",
+    source: "Ideia inspirada no Vivekachudamani",
+    lesson: "Emoções, papéis e circunstâncias sobem e descem como ondas. A consciência que os observa não se perde em nenhuma delas.",
+    question: "Qual papel ou emoção você está confundindo com quem você é?"
+  },
+  {
+    tradition: "Estoicismo",
+    quote: "Não peça que os acontecimentos aconteçam como você quer; queira que aconteçam como acontecem, e sua vida transcorrerá bem.",
+    author: "Epicteto",
+    source: "Manual, VIII",
+    lesson: "Aceitar o fato não é aprovar injustiça nem desistir de agir; é parar de cobrar do real um contrato que ele nunca assinou.",
+    question: "O que muda se você parar de exigir que este fato fosse diferente?"
+  },
+  {
+    tradition: "Estoicismo",
+    quote: "A alma se tinge da cor dos seus pensamentos.",
+    author: "Marco Aurélio",
+    source: "Meditações, V.16",
+    lesson: "O que você repete mentalmente não fica só na mente: vira disposição do corpo, do olhar e das escolhas.",
+    question: "Que pensamento merece menos espaço hoje — e qual merece mais?"
+  },
+  {
+    tradition: "Estoicismo",
+    quote: "Não é que tenhamos pouco tempo; é que perdemos muito dele.",
+    author: "Sêneca",
+    source: "Sobre a brevidade da vida, 1",
+    lesson: "A queixa de falta de tempo muitas vezes esconde escolhas que nunca foram examinadas com calma.",
+    question: "Onde você está gastando tempo que gostaria de estar investindo?"
+  },
+  {
+    tradition: "Estoicismo",
+    quote: "Tenha a morte diante dos olhos e nunca abrigará pensamentos mesquinhos.",
+    author: "Epicteto",
+    source: "Manual, XXI",
+    lesson: "A consciência da finitude não é mórbida: ela relativiza vaidades e devolve urgência ao que realmente importa.",
+    question: "Se esta fase da sua vida terminasse breve, o que ainda mereceria sua energia hoje?"
+  },
+  {
+    tradition: "Psicologia individual",
+    quote: "Não somos determinados pelo que aconteceu, mas pelo sentido que damos ao que aconteceu.",
+    author: "Alfred Adler",
+    source: "Ideia inspirada na Psicologia Individual",
+    lesson: "Recontar uma história não apaga a dor; devolve ao presente a possibilidade de escolher um novo sentido e um novo passo.",
+    question: "Que história do seu passado você pode recontar de um modo mais verdadeiro e mais útil?"
+  },
+  {
+    tradition: "Psicologia do apego",
+    quote: "Explorar o mundo com segurança depende de saber que existe um porto para onde retornar.",
+    author: "John Bowlby",
+    source: "Ideia inspirada na teoria do apego",
+    lesson: "Autonomia não se constrói contra os vínculos, mas sobre bases confiáveis. Fortalecer uma base também fortalece a coragem.",
+    question: "Para quem ou para o que você pode voltar para recuperar força antes de seguir?"
+  },
+  {
+    tradition: "Psicologia do trauma",
+    quote: "O corpo também guarda o que a mente ainda não conseguiu dizer.",
+    author: "Bessel van der Kolk",
+    source: "Ideia inspirada em 'O corpo guarda as marcas'",
+    lesson: "Sentir o corpo com gentileza pode abrir uma saída do piloto automático. Não force nada; apenas note o que já está presente.",
+    question: "Que sensação no corpo você pode apenas notar agora, sem tentar mudá-la?"
+  },
+  {
+    tradition: "Psicologia do flow",
+    quote: "A experiência de fluxo surge quando desafio e habilidade se equilibram.",
+    author: "Mihaly Csikszentmihalyi",
+    source: "Ideia inspirada na psicologia do flow",
+    lesson: "Ajustar o desafio à capacidade atual rende mais do que exigir de si uma versão idealizada. Comece pelo degrau certo.",
+    question: "Como você pode ajustar o tamanho do desafio de hoje?"
+  },
+  {
+    tradition: "Autocompaixão",
+    quote: "Fale consigo mesmo como falaria com alguém que ama e está aprendendo.",
+    author: "Kristin Neff",
+    source: "Ideia inspirada na pesquisa sobre autocompaixão",
+    lesson: "A autocrítica às vezes move pelo medo; a autocompaixão sustenta o esforço sem destruir quem você é.",
+    question: "Que frase dura você pode trocar por uma fala mais justa consigo mesmo?"
+  },
+  {
+    tradition: "Psicologia cognitiva",
+    quote: "Estamos cegos à nossa própria cegueira — e nem sabemos disso.",
+    author: "Daniel Kahneman",
+    source: "Ideia inspirada em 'Rápido e devagar'",
+    lesson: "A confiança na primeira impressão não é prova de precisão. Boas decisões às vezes começam por admitir o que não se vê.",
+    question: "Onde você pode buscar uma perspectiva que contrarie sua primeira leitura?"
   }
 ];
 

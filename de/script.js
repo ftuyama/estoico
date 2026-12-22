@@ -238,6 +238,134 @@ const rituals = [
     source: "Idee inspiriert von seinem Werk",
     lesson: "Du brauchst keine idealen Bedingungen, um etwas zu versuchen; du brauchst genug Sicherheit, um zu beginnen.",
     question: "Wie kannst du den nächsten Schritt ein wenig sicherer und möglicher machen?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Du bist nicht der Gedanke, der vorüberzieht; du bist das Gewahrsein, das ihn bemerkt.",
+    author: "Ramana Maharshi",
+    source: "Idee inspiriert von der Lehre von „Wer bin ich?“",
+    lesson: "Statt mit jedem Gedanken zu diskutieren, kehre zum stillen Gewahrsein zurück, das bemerkt, wie er kommt und geht.",
+    question: "Wer ist sich des Gedankens bewusst, der gerade deinen Geist beschäftigt?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Was du draußen suchst, ist bereits dein eigenes Sein.",
+    author: "Upanishaden",
+    source: "Idee inspiriert von der Chandogya-Upanishad",
+    lesson: "Bestätigung, Sicherheit oder Sinn draußen zu suchen ist natürlich; sich zu erinnern, was schon in dir liegt, gibt der Suche ihr rechtes Maß zurück.",
+    question: "Was versuchst du von außen zu bekommen, das vielleicht schon in dir verfügbar ist?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Du hast ein Recht auf dein Handeln, aber nicht auf dessen Früchte.",
+    author: "Bhagavad Gita",
+    source: "Bhagavad Gita, II.47",
+    lesson: "Tu den Teil, der dir gehört, mit Sorgfalt und lass die Forderung los, das Ergebnis zu kontrollieren. Die Handlung bleibt deine; der Ausgang nicht.",
+    question: "Welche Aufgabe kannst du ganz tun, ohne deinen Frieden an das Ergebnis zu binden?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Beobachte das Verlangen, ohne das Verlangen zu werden, und es verliert einen Teil seiner Macht.",
+    author: "Nisargadatta Maharaj",
+    source: "Idee inspiriert von „Ich bin das“",
+    lesson: "Ein Verlangen, das du als inneres Wetter wahrnimmst, ist kein Befehl mehr. Diesen Abstand zu schaffen ist schon Freiheit.",
+    question: "Welches Verlangen kannst du jetzt bemerken, ohne dich in es zu verwandeln?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Wir sind, was unsere wiederholten Gedanken aus uns gemacht haben; achte deshalb darauf, was du denkst.",
+    author: "Swami Vivekananda",
+    source: "Idee, seinen Vorträgen und Schriften zugeschrieben",
+    lesson: "Wiederholung bahnt Wege im Geist. Zu wählen, wohin du deine Aufmerksamkeit lenkst, ist eine konkrete Form der Selbstbestimmung.",
+    question: "Welchen Gedanken wiederholst du heute, den du gern unterbrechen würdest?"
+  },
+  {
+    tradition: "Vedanta",
+    quote: "Du bist nicht die Welle, die sich verändert; du bist der Ozean, der bleibt.",
+    author: "Adi Shankara",
+    source: "Idee inspiriert vom Vivekachudamani",
+    lesson: "Emotionen, Rollen und Umstände steigen und fallen wie Wellen. Das Gewahrsein, das sie beobachtet, geht in keiner von ihnen verloren.",
+    question: "Welche Rolle oder Emotion verwechselst du mit dem, was du bist?"
+  },
+  {
+    tradition: "Stoa",
+    quote: "Verlange nicht, dass die Dinge geschehen, wie du willst; wünsche, dass sie geschehen, wie sie geschehen, und dein Leben wird gut verlaufen.",
+    author: "Epiktet",
+    source: "Handbuch, VIII",
+    lesson: "Eine Tatsache anzunehmen heißt nicht, Unrecht zu billigen oder das Handeln aufzugeben; es heißt, von der Wirklichkeit keinen Vertrag mehr zu verlangen, den sie nie unterschrieben hat.",
+    question: "Was ändert sich, wenn du aufhörst zu verlangen, dass diese Tatsache anders wäre?"
+  },
+  {
+    tradition: "Stoa",
+    quote: "Die Seele färbt sich in der Farbe ihrer Gedanken.",
+    author: "Marc Aurel",
+    source: "Selbstbetrachtungen, V.16",
+    lesson: "Was du innerlich wiederholst, bleibt nicht nur im Geist: Es wird zur Haltung deines Körpers, deines Blicks und deiner Entscheidungen.",
+    question: "Welcher Gedanke verdient heute weniger Raum — und welcher mehr?"
+  },
+  {
+    tradition: "Stoa",
+    quote: "Wir haben nicht zu wenig Zeit; wir verschwenden viel davon.",
+    author: "Seneca",
+    source: "Über die Kürze des Lebens, 1",
+    lesson: "Die Klage über Zeitmangel verbirgt oft Entscheidungen, die nie in Ruhe geprüft wurden.",
+    question: "Wo verbringst du Zeit, die du lieber investieren würdest?"
+  },
+  {
+    tradition: "Stoa",
+    quote: "Halte dir den Tod vor Augen, und du wirst nie kleinliche Gedanken hegen.",
+    author: "Epiktet",
+    source: "Handbuch, XXI",
+    lesson: "Das Bewusstsein der Endlichkeit ist nicht morbide: Es relativiert Eitelkeiten und gibt dem, was wirklich zählt, seine Dringlichkeit zurück.",
+    question: "Wenn diese Phase deines Lebens bald enden würde, was würde heute noch deine Energie verdienen?"
+  },
+  {
+    tradition: "Individualpsychologie",
+    quote: "Wir werden nicht durch das bestimmt, was geschehen ist, sondern durch den Sinn, den wir dem Geschehenen geben.",
+    author: "Alfred Adler",
+    source: "Idee inspiriert von der Individualpsychologie",
+    lesson: "Eine Geschichte neu zu erzählen löscht den Schmerz nicht; sie gibt der Gegenwart die Möglichkeit zurück, einen neuen Sinn und einen neuen Schritt zu wählen.",
+    question: "Welche Geschichte aus deiner Vergangenheit kannst du wahrer und hilfreicher neu erzählen?"
+  },
+  {
+    tradition: "Bindungspsychologie",
+    quote: "Die Welt voller Zuversicht zu erkunden setzt voraus, dass es einen Hafen gibt, in den man zurückkehren kann.",
+    author: "John Bowlby",
+    source: "Idee inspiriert von der Bindungstheorie",
+    lesson: "Autonomie entsteht nicht gegen Bindungen, sondern auf verlässlichem Grund. Eine Basis zu stärken stärkt auch den Mut.",
+    question: "Zu wem oder wohin kannst du zurückkehren, um Kraft zu schöpfen, bevor du weitergehst?"
+  },
+  {
+    tradition: "Traumapsychologie",
+    quote: "Der Körper bewahrt auch, was der Geist noch nicht in Worte fassen konnte.",
+    author: "Bessel van der Kolk",
+    source: "Idee inspiriert von „Das Trauma in dir“",
+    lesson: "Den Körper freundlich zu spüren kann einen Ausweg aus dem Autopilot öffnen. Erzwinge nichts; bemerke nur, was schon da ist.",
+    question: "Welche Empfindung im Körper kannst du jetzt einfach bemerken, ohne sie verändern zu wollen?"
+  },
+  {
+    tradition: "Flow-Psychologie",
+    quote: "Das Erleben des Flows entsteht, wenn Herausforderung und Fähigkeit im Gleichgewicht sind.",
+    author: "Mihaly Csikszentmihalyi",
+    source: "Idee inspiriert von der Flow-Psychologie",
+    lesson: "Die Herausforderung an dein jetziges Können anzupassen bringt mehr als die Forderung nach einer idealisierten Version deiner selbst. Beginne auf der richtigen Stufe.",
+    question: "Wie kannst du die Größe der heutigen Herausforderung anpassen?"
+  },
+  {
+    tradition: "Selbstmitgefühl",
+    quote: "Sprich mit dir selbst, wie du mit jemandem sprechen würdest, den du liebst und der gerade lernt.",
+    author: "Kristin Neff",
+    source: "Idee inspiriert von der Forschung über Selbstmitgefühl",
+    lesson: "Selbstkritik treibt manchmal durch Angst an; Selbstmitgefühl trägt die Anstrengung, ohne zu zerstören, wer du bist.",
+    question: "Welchen harten Satz kannst du durch eine fairere Art ersetzen, mit dir selbst zu sprechen?"
+  },
+  {
+    tradition: "Kognitive Psychologie",
+    quote: "Wir sind blind für unsere eigene Blindheit — und wissen nicht einmal davon.",
+    author: "Daniel Kahneman",
+    source: "Idee inspiriert von „Schnelles Denken, langsames Denken“",
+    lesson: "Vertrauen in den ersten Eindruck ist kein Beweis für Genauigkeit. Gute Entscheidungen beginnen manchmal damit, einzugestehen, was man nicht sieht.",
+    question: "Wo kannst du eine Perspektive suchen, die deiner ersten Lesart widerspricht?"
   }
 ];
 

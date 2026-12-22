@@ -4,7 +4,7 @@
 
 <p>
   <strong>Um ritual diário de clareza.</strong><br />
-  Estoicismo, filosofia e psicologia em trinta rituais curtos — sem conta, sem app, sem feed infinito.
+  Estoicismo, vedanta, psicologia e filosofia em 46 rituais curtos — sem conta, sem app, sem feed infinito.
 </p>
 
 <p>
@@ -42,11 +42,11 @@ O problema quase nunca é falta de conteúdo. É excesso de **produto** em volta
 
 Cada dia traz três camadas:
 
-1. **A citação** de um pensador — estoicos, filósofos e psicólogos — com a atribuição honesta.
+1. **A citação** de um pensador — estoicos, vedanta, filósofos e psicólogos — com a atribuição honesta.
 2. **Uma ideia para levar** — a tradução da citação para o seu dia.
 3. **Uma pergunta para agora** — não é retórica; é para você responder antes de fechar a aba.
 
-São **30 rituais** que rotacionam pela data. Nada de login, nada de backend, nada de API.
+São **46 rituais** que rotacionam pela data. Nada de login, nada de backend, nada de API.
 
 ## ✨ O que fica fora (de propósito)
 
@@ -84,7 +84,7 @@ O site é estático, sem dependências ou backend, e pode ser publicado pelo Git
 
 ## ➕ Adicionar um idioma
 
-Crie o diretório, inclua os links `hreflang` em todas as páginas existentes, registre a URL no `sitemap.xml` e traduza os 30 rituais no `index.html` e no `script.js` daquele diretório.
+Crie o diretório, inclua os links `hreflang` em todas as páginas existentes, registre a URL no `sitemap.xml` e traduza os 46 rituais no `index.html` e no `script.js` daquele diretório.
 
 ## 📄 Filosofia
 

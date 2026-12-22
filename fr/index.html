@@ -113,51 +113,58 @@
   </head>
   <body>
     <main class="page-shell">
-      <header class="topbar">
-        <a class="brand" href="./" aria-label="Memento, accueil">Memento<span>.</span></a>
-        <nav class="lang-switch" aria-label="Langue">
-          <a href="../" hreflang="pt-BR" lang="pt-BR">PT</a>
-          <a href="../en/" hreflang="en" lang="en">EN</a>
-          <a href="../es/" hreflang="es" lang="es">ES</a>
-          <a href="../fr/" hreflang="fr" lang="fr" aria-current="page">FR</a>
-          <a href="../de/" hreflang="de" lang="de">DE</a>
-          <a href="../it/" hreflang="it" lang="it">IT</a>
-          <a href="../ja/" hreflang="ja" lang="ja">JA</a>
-          <a href="../zh/" hreflang="zh-CN" lang="zh-CN">ZH</a>
-        </nav>
-        <p class="date" id="date"></p>
-      </header>
+      <div class="hero">
+        <header class="topbar">
+          <a class="brand" href="./" aria-label="Memento, accueil">Memento<span>.</span></a>
+          <details class="lang-switch">
+            <summary aria-label="Langue: FR"><span lang="fr">FR</span><span class="lang-caret" aria-hidden="true"></span></summary>
+            <nav aria-label="Langue">
+              <a href="../" hreflang="pt-BR" lang="pt-BR">PT</a>
+              <a href="../en/" hreflang="en" lang="en">EN</a>
+              <a href="../es/" hreflang="es" lang="es">ES</a>
+              <a href="../fr/" hreflang="fr" lang="fr" aria-current="page">FR</a>
+              <a href="../de/" hreflang="de" lang="de">DE</a>
+              <a href="../it/" hreflang="it" lang="it">IT</a>
+              <a href="../ja/" hreflang="ja" lang="ja">JA</a>
+              <a href="../zh/" hreflang="zh-CN" lang="zh-CN">ZH</a>
+            </nav>
+          </details>
+          <p class="date" id="date"></p>
+        </header>
 
-      <section class="ritual" aria-labelledby="ritual-title">
-        <div class="eyebrow"><span class="eyebrow-line"></span><span id="tradition">Stoïcisme</span></div>
-        <p class="kicker">Un rituel de clarté pour aujourd'hui</p>
+        <section class="ritual" aria-labelledby="ritual-title">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span id="tradition">Stoïcisme</span></div>
+          <p class="kicker">Un rituel de clarté pour aujourd'hui</p>
 
-        <blockquote class="quote">
-          <h1 id="ritual-title">“Ce ne sont pas les événements qui troublent les gens, mais les jugements qu'ils portent sur eux.”</h1>
-          <footer>
-            <cite id="author">Épictète</cite>
-            <span aria-hidden="true">·</span>
-            <span id="source">Manuel, idée centrale</span>
-          </footer>
-        </blockquote>
+          <blockquote class="quote">
+            <h1 id="ritual-title">“Ce ne sont pas les événements qui troublent les gens, mais les jugements qu'ils portent sur eux.”</h1>
+            <footer>
+              <cite id="author">Épictète</cite>
+              <span aria-hidden="true">·</span>
+              <span id="source">Manuel, idée centrale</span>
+            </footer>
+          </blockquote>
 
-        <div class="reflection-grid">
-          <section class="reflection" aria-labelledby="lesson-label">
-            <p class="section-label" id="lesson-label">À emporter avec vous</p>
-            <p id="lesson">Avant de réagir, séparez le fait de l'histoire que votre esprit s'en est racontée.</p>
-          </section>
-          <section class="prompt" aria-labelledby="prompt-label">
-            <p class="section-label" id="prompt-label">Une question pour maintenant</p>
-            <p id="question">Quelle interprétation pouvez-vous examiner au lieu de la tenir pour vraie ?</p>
-          </section>
-        </div>
-      </section>
+          <div class="reflection-grid">
+            <section class="reflection" aria-labelledby="lesson-label">
+              <p class="section-label" id="lesson-label">À emporter avec vous</p>
+              <p id="lesson">Avant de réagir, séparez le fait de l'histoire que votre esprit s'en est racontée.</p>
+            </section>
+            <section class="prompt" aria-labelledby="prompt-label">
+              <p class="section-label" id="prompt-label">Une question pour maintenant</p>
+              <p id="question">Quelle interprétation pouvez-vous examiner au lieu de la tenir pour vraie ?</p>
+            </section>
+          </div>
+        </section>
 
-      <section class="about" aria-labelledby="about-title">
+        <a class="scroll-cue" href="#about">À propos</a>
+      </div>
+
+      <section class="about" id="about" aria-labelledby="about-title">
         <p class="section-label">À propos de Memento</p>
         <h2 id="about-title">Un rituel quotidien de clarté</h2>
-        <p>Memento rassemble des lectures du stoïcisme, de la philosophie et de la psychologie en un rituel simple pour votre journée : une phrase à méditer, une leçon à retenir et une question pour l'instant.</p>
-        <p>Chaque jour de l'année s'appuie sur une tradition différente — d'Épictète et Marc Aurèle à Viktor Frankl et la psychologie positive — toujours avec une idée pratique plutôt qu'une formule toute faite.</p>
+        <p>Memento rassemble des lectures du stoïcisme, du vedanta, de la philosophie et de la psychologie en un rituel simple pour votre journée : une phrase à méditer, une leçon à retenir et une question pour l'instant.</p>
+        <p>Chaque jour de l'année s'appuie sur une tradition différente — d'Épictète et Marc Aurèle à Ramana Maharshi, Viktor Frankl et la psychologie — toujours avec une idée pratique plutôt qu'une formule toute faite.</p>
         <h3 class="about-how-title">Comment ça marche</h3>
         <ol class="about-steps">
           <li>Lisez la réflexion du jour calmement, sans vous presser.</li>
